@@ -1,0 +1,12 @@
+langchain
+langchain-groq
+langchain-core
+langchain_community
+docx2txt
+pypdf
+langchain_chroma
+sentence_transformer
+python-multipart
+fastapi
+uvicorn
+pyodbc
